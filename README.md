@@ -1,13 +1,3 @@
-# Spark Property Market Analysis
-
-This project explores large-scale analysis of the Australian property market using
-Apache Spark, focusing on data processing, transformation, and performance
-comparison across different Spark abstractions.
-
-The work demonstrates how the same analytical questions can be approached using
-RDDs, DataFrames, and Spark SQL, highlighting the trade-offs between flexibility,
-expressiveness, and execution efficiency.
-
 ## Project Overview
 The goal of this project is to derive meaningful insights from historical property
 transaction data by leveraging distributed data processing techniques.
@@ -25,6 +15,12 @@ multi-core local environment.
 The dataset consists of historical property transaction records, enriched with
 auxiliary metadata such as council information, zoning, and property purpose
 mappings.
+
+Due to size, the dataset is not stored in this repository.
+
+To reproduce the analysis:
+1. Download the dataset from the official source
+
 
 The data exhibits typical big data characteristics:
 - Large volume of transaction records
