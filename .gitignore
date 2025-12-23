@@ -1,0 +1,4 @@
+# Large dataset files
+dataset/nsw_property_price.csv
+*.csv
+*.json
